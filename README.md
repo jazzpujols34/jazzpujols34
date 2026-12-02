@@ -33,7 +33,7 @@ Technical highlights:
 
 ### [Podsight](https://podsight.tw/) — Podcast Intelligence
 
-Processes 3 Taiwan finance podcasts daily — 100+ episodes transcribed, summarized, and auto-published to a Telegram channel with zero manual intervention.
+Processes 2 Taiwan finance podcasts daily — 100+ episodes transcribed, summarized, and auto-published to a Telegram channel with zero manual intervention.
 
 Fully automated pipeline: GitHub Actions fires twice daily → Whisper transcription → AI summarization → social-ready drafts for 6 platforms → Telegram push.
 
