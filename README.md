@@ -1,8 +1,8 @@
 # Jazz Lien
 
-**AI Product Engineer · Full-Stack Builder · GCP Authorized Trainer**
+**AI Product Engineer**
 
-I build AI-powered products and ship them.
+I build and ship AI products end to end.
 
 > [jazzlien.com](https://jazzlien.com/)
 
@@ -10,9 +10,11 @@ I build AI-powered products and ship them.
 
 ## About
 
-Foreign languages graduate turned cloud solutions architect turned indie maker. Spent years helping enterprises adopt GCP, then equipped myself with AI tools and knowledge and built products stuck in my head for a long time. Now I ship AI-powered tools — from video generation to podcast intelligence — end to end, and open-source the developer tooling I build for Claude Code along the way.
+AI Product Engineer in Taipei. I build and ship AI products end to end — from video generation to podcast intelligence — and open-source the developer tooling I build for Claude Code along the way.
 
-Open to product engineering, training roles and collaborations on AI tooling.
+Background: foreign languages graduate, then Solution Architect/TAM at CloudMile, and a Google Cloud Authorized Trainer.
+
+Open to product engineering roles and collaborations on AI tooling.
 
 ---
 
@@ -31,7 +33,7 @@ Technical highlights:
 
 ### [Podsight](https://podsight.tw/) — Podcast Intelligence
 
-Processes 3 Taiwan finance podcasts daily — 100+ episodes transcribed, summarized, and auto-published to a Telegram channel with zero manual intervention.
+Processes 2 Taiwan finance podcasts daily — 100+ episodes transcribed, summarized, and auto-published to a Telegram channel with zero manual intervention.
 
 Fully automated pipeline: GitHub Actions fires twice daily → Whisper transcription → AI summarization → social-ready drafts for 6 platforms → Telegram push.
 
